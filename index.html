@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ui/li 활용 및 formspree</title>
+</head>
+
+<body>
+    <form action="https://formspree.io/f/xnjvbgga" method="post">
+        <ul>
+            <li>
+                <label for="username">이름: </label>
+                <input type="text" id="username" name="username" placeholder="NAME">
+            </li>
+            <li>
+                <label for="useremail">이메일: </label>
+                <input type="email" id="useremail" name="email" placeholder="EMAIL">
+            </li>
+            <li>
+                <label for="msg">메모 : </label>
+                <textarea name="msg" id="msg" placeholder="memo"></textarea>
+            </li>
+        </ul>
+        <input type="submit" value="전송">
+    </form>
+</body>
+</html>
